@@ -1,0 +1,56 @@
+.main{
+    display: grid;
+    /* grid-template-columns: 20% 20% 20% 20%; */
+    grid-template-columns: repeat(4,23%);
+    /* grid-template-rows: 500px 500px 500px 500px 500px; */
+    grid-template-rows: repeat(5,600px);
+    justify-content: space-between;
+    gap: 20px;
+}
+.main > div{
+    background-color: rgb(87, 158, 133) ;
+    color: rgb(15, 9, 9);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 8px;
+}
+.main >div > button{
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(47, 220, 255);
+    color: rgb(175, 59, 142);
+}
+.main > div > button:active{
+    background-color: white;
+    color: black;
+}
+.main img{
+    width: 100%;
+    height: 200px;
+}
+
+.search {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.search input {
+  width: 350px;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: none;
+  background-color: #f1f1f1;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.search input:focus {
+  background-color: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
